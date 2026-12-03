@@ -9,15 +9,13 @@ Charlie Munger
 
 # Know where your business could fail. Then don't go there.
 
-Make the autonomous economy governable, and therefore priceable.
+Arkaya exists to reduce businesses' all-in financing costs and build defensible enterprise value.
 
 A quiet year proves nothing about your controls. Evidence comes from their exercise, not their existence.
 
-AI now finds weaknesses faster than most businesses can fix them. Resilience is built from each test, incident and near miss: what held, what did not, and what you did next.
+Businesses build resilience capital by turning compounding risk intelligence into the capacity to withstand disruption, contain loss, continue trading and recover. They test that capacity across their key risk domains and record the results through a defensive playbook fit for the AI age. The evidence helps boards, lenders, insurers and acquirers judge the cash flows and enterprise value at risk, including where a claim is contradicted or remains unproven.
 
-Proving you are investable means proving you are governable, at the speed agentic AI moves.
-
-Arkaya is not a governance platform. It builds the evidence layer a company and its insurers, lenders and acquirers can agree to rely on: what is recorded, in what form, and how it is tested, independent of the vendors who monitor the risk. The parties set the terms, and insurers, lenders and acquirers decide what it is worth.
+Arkaya is not a governance platform. It builds the evidence layer a company and its insurers, lenders and acquirers can agree to rely on, independent of the vendors who monitor the risk. The parties set the terms, and insurers, lenders and acquirers decide what it is worth.
 
 ## How the evidence travels
 
@@ -32,9 +30,13 @@ Arkaya takes one role per record, installs nothing in your systems and prices no
 
 Insurers, lenders and acquirers can also appoint Arkaya to read a record it has not worked on.
 
+Proving you are investable means proving you are governable, at the speed agentic AI moves.
+
 ## Find the weakness before someone prices it. Prove what you did about it, and when.
 
 Give insurers, lenders and acquirers evidence of your risk maturity trajectory, measured on a basis you and they agree: which weaknesses in the risk domains that drive value were fixed, reduced or accepted, how quickly, and whether the result held. They decide what it is worth.
+
+Resilience is built from each test, incident and near miss: what held, what did not, and what you did next.
 
 Arkaya's defensive playbook reads the records you supply across your key risk domains, with particular attention to technology and AI, shows where the risk you believe you carry differs from the risk your evidence can independently demonstrate, and flags where the records are too thin to tell. It records each decision to fix, reduce, transfer or accept the risk, every test of the result, including tests that failed, and what remains open. Your team or your advisers decide and do the work; Arkaya assembles the evidence in a form that insurers, lenders and acquirers can test for themselves, off the platform that produced it. Arkaya is a service, not software. It reads only the records supplied to it and installs nothing in any organisation's systems.
 
