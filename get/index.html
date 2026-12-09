@@ -503,7 +503,9 @@
         <p>Retrieve from <code>/get/v1/</code>. Each entry carries its digest from <a href="/get/v1/MANIFEST.json">MANIFEST.json</a> in the profile's own form: base58-btc multibase over the multihash-prefixed SHA-256 of the bytes. Check the digest before you read the file.</p>
         <ul>
           <li><a href="/get/v1/specifications/Arkaya_Layer1_Cryptographic_Profile_v5.md">Cryptographic Profile v5</a>. W3C Data Integrity, cryptosuite eddsa-jcs-2022, RFC 8785 canonicalisation, Ed25519. Section 8 states the proof-check procedure.</li>
-          <li><a href="/get/v1/specifications/Arkaya_Layer1_Interface_and_Conformance_Specification_v4.md">Interface and Conformance Specification v4</a>. The registered acceptance tests, including V-3: the check re-run with every Arkaya-operated domain blocked at DNS, which must return the same result.</li>
+          <li><a href="/get/v1/specifications/Arkaya_Layer1_Interface_and_Conformance_Specification_v4.md">Interface and Conformance Specification v4</a>. The registered acceptance tests, including V-3: the check re-run with every Arkaya-operated domain blocked at DNS, which must return the same result.
+            <p>Superseded in part by the <a href="/get/candidates/Arkaya_Layer1_Interface_and_Conformance_Specification_v5.md">Interface and Conformance Specification v5 candidate</a> (9 December 2026): R-9 no longer requires a time-stamp token on every record. The v5 candidate is not approved and is not a basis for a conformance claim.</p>
+          </li>
           <li><a href="/get/v1/vectors/vectors_v5_candidate.json">Candidate vector set v5</a>. Seven records that must pass and fifteen that must fail, each failure with its stated reason. Forty-nine checks.</li>
           <li><a href="/get/v1/vectors/xverify_v5.mjs">xverify_v5.mjs</a>. An independent checker in JavaScript, written against the specification rather than against the generator. Node 18 or later.</li>
           <li><a href="/get/v1/vectors/generate_vectors_v5.py">generate_vectors_v5.py</a>. The deterministic generator, so a reader can see how the vectors were produced.</li>
