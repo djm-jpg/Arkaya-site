@@ -60,7 +60,7 @@ Current GET candidate: editorial revision v5 (normative 1.0). A correction, v6, 
 How the schema's arrays relate to the record body is an open question, listed for version 1.1.
 
 - [Layer 1 implementer pack](https://arkayarisk.com/get): Captured technical material includes Cryptographic Profile v5 (W3C Data Integrity, eddsa-jcs-2022, RFC 8785 canonicalisation, Ed25519), Interface and Conformance Specification v4, a candidate vector set with 49 checks, a checker script and a reading-side conformance corpus. These specification versions are separate from GET's editorial revision.
-- [Interface and Conformance Specification v5](https://arkayarisk.com/get/candidates/Arkaya_Layer1_Interface_and_Conformance_Specification_v5.md): Candidate, 9 December 2026; not approved; supersedes v4 in part.
+- [Interface and Conformance Specification v5](https://arkayarisk.com/get/candidates/Arkaya_Layer1_Interface_and_Conformance_Specification_v5.md): Candidate, 9 December 2026; not approved and not a basis for a conformance claim. Proposed replacement for v4 (revises R-9 and R-10; adds R-42); sits outside the v1 pack and references Cryptographic Profile v6 (candidate).
 - [Discovery document](https://arkayarisk.com/.well-known/governance-evidence.json): Index of the schema, implementer pack, specifications, vectors, fixture keys and digests. Technical entries describe specifications and registered test requirements, rather than proof that those tests have passed.
 
 ## Charter publication record
