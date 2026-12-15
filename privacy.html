@@ -39,7 +39,7 @@ main h2{margin-top:42px}
 <p>We are registered with the Information Commissioner's Office as a data controller, registration number ZC299918.</p>
 <h2>What we collect and why</h2>
 <p><strong>When you write to us through a form.</strong> Our forms ask for your email address. The call-request form also asks for your name, organisation and question. We use these only to reply, arrange the call or send the brief you asked for. Our lawful basis is our legitimate interest in answering enquiries, or taking steps you asked for before a contract.</p>
-<p><strong>When you visit.</strong> We count visits with Cloudflare Web Analytics. It sets no cookies and does not identify you; we see only totals, such as which pages are read and roughly where from. We use them only to improve the site. It is switched off if your browser sends Global Privacy Control or Do Not Track, or if you use the button below.</p>
+<p><strong>When you visit.</strong> We count visits with Cloudflare Web Analytics. It sets no cookies and does not identify you; we see only totals, such as which pages are read and roughly where from. We use them only to improve the site. It is switched off if your browser sends Global Privacy Control or Do Not Track, or if you use the button below. Visits to this page are never counted.</p>
 <p><strong>Hosting.</strong> Netlify hosts the site and, like any web server, briefly logs each request, including your IP address, to run and secure it. Our fonts are served from our own site, so no font service sees your visit.</p>
 <h2>Who handles it</h2>
 <p>Netlify (hosting and form submissions) and Cloudflare (visit counts) process data for these purposes only. Both are based in the United States; transfers rely on the UK's approved transfer safeguards. We do not sell your data or use it for advertising.</p>
@@ -53,46 +53,7 @@ main h2{margin-top:42px}
 </div>
 </main>
 <footer><div class="wrap"><p>Arkaya is a service, not software. Companies commission its defensive playbook; insurers, lenders and acquirers test the evidence for themselves and make their own decisions.</p><p style="margin:0">Arkaya does not advise on or place insurance, score organisations or certify them. Arkaya Risk Limited, registered in England and Wales, no. 17380022. Registered office: Oxford House, 15-17 Mount Ephraim Road, Tunbridge Wells, England, TN1 1EN.</p><div class="res" role="navigation" aria-label="Resources"><a href="/questions">Questions and answers</a><a href="/schema">Open schema</a><a href="/get">Developer material</a><a href="/library">Library</a><a href="/founder">Founders</a><a href="https://record.arkayarisk.com/disclosures/">Disclosure record</a><a href="/privacy">Privacy</a><a href="/name">Why the name Arkaya</a></div></div></footer>
-<script>
-(() => {
-  const key = 'arkaya-analytics-optout';
-  const button = document.getElementById('visit-counting-toggle');
-  const status = document.getElementById('visit-counting-status');
-  let optedOut;
-
-  function render() {
-    button.textContent = optedOut
-      ? 'Turn visit counting back on'
-      : 'Turn off visit counting on this browser';
-    status.textContent = optedOut ? 'Visit counting is off on this browser.' : '';
-  }
-
-  function showStorageError() {
-    status.textContent = 'Your browser blocked this setting; visit counting stays off.';
-  }
-
-  try {
-    optedOut = localStorage.getItem(key) === '1';
-  } catch {
-    showStorageError();
-    return;
-  }
-
-  render();
-  button.hidden = false;
-  button.addEventListener('click', () => {
-    try {
-      if (optedOut) localStorage.removeItem(key);
-      else localStorage.setItem(key, '1');
-    } catch {
-      showStorageError();
-      return;
-    }
-    optedOut = !optedOut;
-    render();
-  });
-})();
-</script>
+<script src="/privacy.js" defer></script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
