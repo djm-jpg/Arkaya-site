@@ -184,15 +184,7 @@
     <div id="libLinks">
       <p style="margin-top:10px"><a class="dl" href="/arkaya-paper-1-financial-signal.pdf" download>Paper 1 &rarr;</a>&nbsp;&nbsp;&nbsp;<a class="dl" href="/arkaya-paper-2-insurance-pricing.pdf" download>Paper 2 &rarr;</a>&nbsp;&nbsp;&nbsp;<a class="dl" href="/arkaya-paper-4-radical-uncertainty.pdf" download>Paper 4 &rarr;</a>&nbsp;&nbsp;&nbsp;<a class="dl" href="/arkaya-price-of-proof.pdf" download>The Price of Proof &rarr;</a></p>
     </div>
-    <script>
-      document.getElementById('libForm').addEventListener('submit', function(e){
-        e.preventDefault();
-        var f = e.target;
-        fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(new FormData(f)).toString()})
-          .then(function(r){ if(!r.ok) throw 0; f.style.display='none'; document.getElementById('libLinks').style.display='block'; })
-          .catch(function(){ document.getElementById('libError').style.display='block'; });
-      });
-    </script>
+    <script src="/library.js" defer></script>
   </div>
 </section>
 

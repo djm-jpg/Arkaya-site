@@ -1,5 +1,6 @@
 (() => {
   if (location.hostname !== 'arkayarisk.com') return;
+  if (location.pathname === '/privacy' || location.pathname === '/privacy.html') return;
   if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
   try {
     if (localStorage.getItem('arkaya-analytics-optout') === '1') return;
