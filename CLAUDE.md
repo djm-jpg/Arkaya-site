@@ -27,9 +27,10 @@ Pages, and whether they are in the navigation (October ship, OPS_Website_October
 
 | In the navigation | Reached otherwise |
 |---|---|
-| Primary: WHO WE HELP (`/#routes` on `index.html`), SERVICES (`services.html`), EVIDENCE EXAMPLE (`evidence.html`), OPEN SCHEMA (`schema.html`) | Footer "Resources" on every page: `doctrine.html`, `library.html`, `standard.html`, `emit.html` ("For emitters"), `read.html` ("For readers") |
+| Primary: WHO WE HELP (`/#start` on `index.html`), SERVICES (`services.html`), EVIDENCE EXAMPLE (`evidence.html`), OPEN SCHEMA (`schema.html`) | Footer "Resources" on every page: `doctrine.html`, `library.html`, `standard.html`, `emit.html` ("For emitters"), `read.html` ("For readers") |
 | Secondary: About (`founder.html`) | `architecture.html`, `get/index.html`: in-page routes from `/schema` (DQ-26) and `llms.txt` |
 | `index.html` (home, buyer-led) | `infinity.html`: kept, never served; `/infinity` and `/infinity.html` are forced 301s to `/evidence` (DQ-40). `solutions.html`, `ecosystem.html`: kept, never served; `/solutions`, `/ecosystem` and their `.html` paths are forced 301s to `/read` |
+| | `404.html`: served by Netlify for unknown addresses; in neither the navigation nor llms.txt, by design. |
 
 The header is identical on every page: WHO WE HELP · SERVICES · EVIDENCE EXAMPLE · OPEN SCHEMA, then
 About. The footer's contact block is unchanged; the Resources block sits beside it. A redirect over a file that still exists needs the `!` force flag, or
